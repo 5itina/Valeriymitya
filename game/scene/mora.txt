@@ -1,0 +1,6 @@
+這些就當作是委託你們的酬勞，還請不要告訴瓦列里我往哪個方向去喔。;
+changeFigure:none -left14;
+changeFigure:T smile.png -right14 -next;
+changeFigure:paimon hug.png -next;
+派蒙:好多摩拉！旅行者～我們跟米提亞這麼熟了，幫個小忙沒什麼關係的對不對。;
+changeScene:HE.txt;

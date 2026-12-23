@@ -1,0 +1,53 @@
+派蒙:他跑得還真快……;
+有這麼急嗎？;
+changeFigure:v stand2.png -left14 -next;
+瓦列里:旅行者，派蒙你們好。;
+changeFigure:T stand.png -right14 -next;
+changeFigure:paimon hi.png -next;
+派蒙:哇啊！瓦……瓦列里？！;
+瓦列里:你們看到米提亞了嗎？;
+派蒙:喔喔米提亞啊，我們剛剛才遇到他。;
+他往……往那個方向去了！;
+:旅行者試圖阻止派蒙，可惜動作不夠快。;
+changeFigure:v stand2noeyes.png -left14 -next;
+瓦列里:知道了，謝謝你們的情報。;
+changeFigure:none -left14 -next;
+:瓦列里朝著派蒙指的反方向走去。;
+派蒙:等等不是那邊！;
+旅行者:派蒙說謊的樣子太明顯了……;
+派蒙:怎麼會這樣……;
+bgm:Love Waltz  by Nikos Spiliotis.mp3;
+changeFigure:none -next;
+changeFigure:none -right14 -next;
+changeBg:resturant.png -next;
+:告別旅行者和派蒙後，米提亞來到了老庭院餐廳。;
+changeBg:dining place.png -next;
+changeFigure:m stand.png -left14 -next;
+:晚餐時段的餐廳人流量不少，不過瓦列里推門進來，一眼就看見角落裡的米堤亞。;
+:桌上有著魚湯、醃製蔬菜等，是瓦列里愛吃的，當然也有米提亞自己愛吃的菜。;
+changeFigure:v stand2.png -right14 -next;
+米提亞:來的正好，菜剛上齊。;
+changeFigure:m winkstand.png -left14 -next;
+別板著一張臉了嘛，坐這兒，特意給你留的位置。;
+再說，我做完了工作，來休息一下找找靈感有何不可？;
+changeFigure:v stand2noeyes.png -right14 -next;
+瓦列里:真的做完的話你跑什麼？;
+changeFigure:v clap.png -right14 -next;
+而且，那些是你昨天就該完成的。;
+:瓦列里嘴上唸叨著，身體卻還是拉開椅子坐下。;
+changeFigure:none -left14 -next;
+changeFigure:none -right14 -next;
+changeBg:ending.png;
+瓦列里:只是正好到午飯時間，陪你吃頓飯。;
+米提亞:是是是～;
+瓦列里:用完餐就乖乖跟我回去。;
+米提亞:再不動筷我就要餵你了。;
+:;
+intro:HE 愉快的用餐時光
+  -fontSize=large
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -hold;
+end;

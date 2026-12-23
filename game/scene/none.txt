@@ -1,0 +1,3 @@
+改天請你們吃飯，還請不要告訴瓦列里我往哪個方向去喔。;
+changeFigure:none -left14;
+changeScene:HE.txt;

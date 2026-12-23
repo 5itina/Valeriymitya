@@ -1,0 +1,5 @@
+這些就當作是委託你們的酬勞，還請不要告訴瓦列里我往哪個方向去喔。;
+changeFigure:T smile.png -right14 -next;
+旅行者:幫助朋友我義不容辭！;
+changeFigure:none -left14;
+changeScene:HE.txt;

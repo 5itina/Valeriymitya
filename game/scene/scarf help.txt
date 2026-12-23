@@ -1,0 +1,40 @@
+changeFigure:m idea.png -left14 -next;
+這……這當然是……隨風飛翔了！;
+歌劇《山與雀》裡很經典的曲目。;
+bgm:happy mood.mp3;
+changeFigure:mermaid smile.png -right14 -next;
+沃雅妮莎:很好很好，看來你有認真對待我的表演。;
+瓦列里先生就交給我了，你從那邊的員工通道離開吧。;
+changeFigure:m winkstand.png -left14 -next;
+米提亞:謝謝！有時間的話我還會來看演出的。;
+changeFigure:none -left14 -next;
+changeFigure:mermaid stand.png -right14 -next;
+changeBg:劇院.png -next;
+:過了一會兒;
+changeFigure:v stand.png -left14 -next;
+瓦列里:午好，沃雅妮莎女士。;
+沃雅妮莎:午好，瓦列里先生。;
+changeFigure:mermaid showhand.png -right14 -next;
+您來的正是時候，再過五分鐘就是奧黛塔的演出時間了。;
+瓦列里:我不是來看演出的。;
+我來帶米提亞回去工作，請問您看到他往哪個方向走了嗎？;
+changeFigure:mermaid showhand.png -right14 -next;
+沃雅妮莎:米提亞先生今天確實有來劇院，一如既往地邊看劇邊記錄靈感。;
+瓦列里:他果然來了這兒。;
+所以他往哪個方向走了？;
+沃雅妮莎:聽說米提亞先生曾經讓其他研究員假扮成他的樣子，這是真的嗎？;
+changeFigure:v think.png -left14 -next;
+瓦列里:確實有過這回事，但我想問的是…… -notend;
+沃雅妮莎:那我必須好好確認一下，我見到的是否是真正的米提亞先生呢。;
+intro:沃雅妮莎拉著瓦列里「確認」了許久，來劇院的到底是不是真正的米提亞。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -hold;
+changeBg:center.png -next;
+changeFigure:none -right14 -next;
+changeFigure:mscarf.png -left14 -next;
+米提亞:謝了圍巾，還好有你提醒我。　;
+choose:（揮揮手）:scarf.txt|（比個耶）:scarf.txt;

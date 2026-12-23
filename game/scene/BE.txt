@@ -1,0 +1,32 @@
+米提亞:這……這當然是……「冰淞之下」了！;
+每次來劇院都能聽到沃雅妮莎演唱這首曲子，曲中豐富的情感層次總是令我陶醉其中。;
+沃雅妮莎:唉呀～米提亞先生如此陶醉於我的演出，真令人開心。;
+changeFigure:mermaid stand.png
+  -right14
+  -transform={"colorRed":148,"colorGreen":148,"colorBlue":148,"bevelRed":255,"bevelGreen":255,"bevelBlue":255,"oldFilm":0}
+  -next;
+不過「冰淞之下」不在今天的節目名單裡。;
+changeFigure:mshock.png -left14 -next;
+看來米提亞先生比起欣賞我的演出，更想跟瓦列里先生回去工作呢。;
+intro:沒有沃雅妮莎的幫助，米提亞很快就被瓦列里抓回去工作了。
+  |當然，我們的天才能源專家是不會放棄翹班……呃我是說外出找尋靈感的。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -hold;
+intro:Bad End 1 請好好地欣賞演出
+  -fontSize=large
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -userForward;
+intro:專心觀賞演出是對表演者的尊重喔^_^
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+end;

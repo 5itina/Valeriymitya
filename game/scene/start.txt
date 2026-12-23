@@ -1,0 +1,69 @@
+; 初始场景，以及特效演示
+bgm:选择背景音乐;
+intro:美好的一天從科洛列夫茨基劇場開始。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -userForward;
+bgm:classic music.mp3;
+changeBg:劇院.png -next;
+:沃雅妮莎空靈又宏亮的歌聲在場內環繞。;
+:觀眾們被她的表演吸引，沉醉於這難得的感官體驗。;
+changeFigure:mnoteing.png -left14 -next;
+米提亞:今天也是靈感併發的一天。 -left14;
+:在這和諧的背景下，米提亞更是沉浸於紀錄中。;
+:很快，沃雅妮莎的演出來到了尾聲。;
+:直到此時米提亞才意猶未盡地從筆記中回神。;
+changeFigure:none -left14 -next;
+changeFigure:v stand2.png;
+changeFigure:none -next;
+changeFigure:mshock.png -left14 -next;
+米提亞:糟糕，瓦列里已經來了，得趕緊溜。;
+changeFigure:none -left14 -next;
+changeFigure:mshock.png -exitDuration=60 -next;
+playEffect:sword-wood-shield-hit.mp3;
+changeFigure:Xia stand.png -right14;
+changeFigure:none -next;
+changeFigure:mshock.png -left14 -next;
+ -sayPlaceHolder;
+哎呦！不好意思撞到你了，沒事吧？;
+阿羅夏:米提亞？;
+changeFigure:m think .png -left14 -next;
+米提亞:阿羅夏？;
+阿羅夏:下一場就是奧黛塔的演出，你不留下來看嗎？;
+米提亞:瓦列里來找我了，下次吧，下次一定。;
+changeFigure:Xia think.png -right14 -next;
+阿羅夏:這樣啊，那你要不要從那邊的員工通道繞出去？;
+changeFigure:m winkstand.png -left14 -next;
+米提亞:那真是太謝謝你了，改天請你吃飯！;
+阿羅夏:不過我現在還有工作，你先自己過去吧。;
+米提亞:知道了，下次見！;
+changeFigure:none -left14 -next;
+changeFigure:none -right14 -next;
+changeBg:backdoor.png -next;
+:來到了員工通道附近。;
+:遇到了剛退場的沃雅妮莎。;
+changeFigure:m stand.png -left14 -next;
+changeFigure:mermaid showhand.png -right14 -next;
+沃雅妮莎:米提亞？你怎麼會在這兒？;
+米提亞:事情是這樣的……;
+intro:將來龍去脈告訴了沃雅妮莎。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500
+  -hold;
+changeFigure:mermaid stand.png -right14 -next;
+沃雅妮莎:想讓我幫您拖住瓦列里先生? 也不是不行。;
+不過您需要先回答我一個問題。;
+bgm:Step and Step Closer.mp3;
+changeFigure:m think .png -left14 -next;
+米提亞:（等等……難道說！）;
+changeFigure:mermaid showhand.png -right14 -next;
+沃雅妮莎:米提亞先生，我今天演唱的曲目，是什麼？;
+米提亞:（我就知道！）;
+這……這當然是……;
+choose:冰淞之下:BE.txt|隨風飛翔:scarf help.txt;

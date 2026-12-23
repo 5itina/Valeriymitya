@@ -1,0 +1,6 @@
+Game_name:米提亞今天被抓到了嗎?;
+Game_key:c968dd3602c19d;
+Title_img:with title.jpg;
+Title_bgm:cute bgm.mp3;
+Textbox_theme:imss;
+Default_Language:zh_TW;
